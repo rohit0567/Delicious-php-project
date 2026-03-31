@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+     background: linear-gradient(to right, #f6efe6, #f7d9c4);
+    
+}
+i{
+    color: rgb(35, 34, 34);
+}
+.mt-8{
+    margin-top: 8rem;
+}
+
